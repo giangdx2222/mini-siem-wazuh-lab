@@ -1,0 +1,4 @@
+*.env
+*internal_users.yml
+*.key
+*.pem
